@@ -1,0 +1,94 @@
+// Measures for the Order-to-Delivery report. Create them in a table called _Measures.
+
+// ---------- Orders ----------
+Open Orders =
+CALCULATE ( COUNTROWS ( fact_order ), fact_order[is_open] = TRUE () )
+
+Open Value USD =
+CALCULATE ( SUM ( fact_order[value_usd] ), fact_order[is_open] = TRUE () )
+
+Overdue Orders =
+CALCULATE ( [Open Orders], fact_order[risk_level] = "Overdue" )
+
+At Risk Orders =
+CALCULATE ( [Open Orders], fact_order[risk_level] = "High" )
+
+At Risk or Overdue % =
+DIVIDE ( [At Risk Orders] + [Overdue Orders], [Open Orders] )
+
+Due Next 14 Days =
+CALCULATE (
+    [Open Orders],
+    fact_order[days_to_scheduled] >= 0,
+    fact_order[days_to_scheduled] <= 14
+)
+
+// ---------- Delivery performance ----------
+Delivered Orders =
+CALCULATE ( COUNTROWS ( fact_order ), fact_order[is_open] = FALSE () )
+
+On-Time Rate =
+DIVIDE (
+    CALCULATE ( [Delivered Orders], fact_order[delivered_late] = FALSE () ),
+    [Delivered Orders]
+)
+
+On-Time Rate Last 90 Days =
+VAR SnapshotDate = MAX ( fact_order[snapshot_date] )
+RETURN
+    CALCULATE (
+        [On-Time Rate],
+        KEEPFILTERS (
+            FILTER (
+                ALL ( fact_order[delivered_date] ),
+                fact_order[delivered_date] > SnapshotDate - 90
+                    && fact_order[delivered_date] <= SnapshotDate
+            )
+        )
+    )
+
+Avg Delay Days (Late Orders) =
+CALCULATE ( AVERAGE ( fact_order[delay_days] ), fact_order[delivered_late] = TRUE () )
+
+// ---------- Process steps ----------
+Step Rows =
+COUNTROWS ( fact_order_step )
+
+Steps Overdue =
+CALCULATE ( [Step Rows], fact_order_step[status] = "Overdue" )
+
+Steps Due Soon =
+CALCULATE ( [Step Rows], fact_order_step[status] = "Open - due soon" )
+
+Step On-Time % =
+DIVIDE (
+    CALCULATE ( [Step Rows], fact_order_step[status] = "Done on time" ),
+    CALCULATE ( [Step Rows], fact_order_step[status] IN { "Done on time", "Done late" } )
+)
+
+Avg Step Variance Days =
+AVERAGE ( fact_order_step[variance_days] )
+
+// ---------- Trend and backtest ----------
+Open Orders (Trend) =
+SUM ( fact_snapshot_trend[open_orders] )
+
+Backtest Late Rate =
+AVERAGE ( rule_backtest[late_rate] )
+
+// ---------- Labels and conditional formatting ----------
+Snapshot Label =
+"Snapshot: " & FORMAT ( MAX ( fact_order[snapshot_date] ), "dd mmm yyyy" )
+
+Risk Color =
+VAR Level = SELECTEDVALUE ( fact_order[risk_level] )
+RETURN
+    LOOKUPVALUE ( dim_risk_level[color], dim_risk_level[risk_level], Level )
+
+Status Color =
+VAR S = SELECTEDVALUE ( fact_order_step[status] )
+RETURN
+    LOOKUPVALUE ( dim_status[color], dim_status[status], S )
+
+Order Title =
+"Order " & SELECTEDVALUE ( fact_order[order_id] ) & " - " & SELECTEDVALUE ( fact_order[vendor] )

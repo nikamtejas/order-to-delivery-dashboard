@@ -1,0 +1,13 @@
+{
+  "name": "Order-to-Delivery",
+  "dataColors": ["#3B6EA8", "#E67E22", "#239B56", "#C0392B", "#F4D03F", "#8E44AD", "#95A5A6", "#16A085"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2933",
+  "tableAccent": "#3B6EA8",
+  "good": "#239B56",
+  "neutral": "#F4D03F",
+  "bad": "#C0392B",
+  "maximum": "#C0392B",
+  "center": "#F4D03F",
+  "minimum": "#239B56"
+}
