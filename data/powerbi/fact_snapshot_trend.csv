@@ -1,0 +1,105 @@
+risk_level,current_step,open_orders,open_value_usd,snapshot_date
+High,Delivered to client,7,54589.270000000004,2014-01-31
+Low,Delivered to client,427,101105412.14,2014-01-31
+Low,PO placed with vendor,176,3721520.55,2014-01-31
+Medium,Delivered to client,190,53208148.74,2014-01-31
+Medium,PO placed with vendor,5,164640.0,2014-01-31
+Overdue,Delivered to client,28,984145.06,2014-01-31
+High,Delivered to client,184,70159595.11,2014-02-28
+Low,Delivered to client,119,28530321.74,2014-02-28
+Low,PO placed with vendor,185,6938419.2700000005,2014-02-28
+Medium,Delivered to client,244,42846993.31,2014-02-28
+Medium,PO placed with vendor,6,317378.0,2014-02-28
+Overdue,Delivered to client,5,513100.1,2014-02-28
+High,Delivered to client,168,62302397.35,2014-03-31
+Low,Delivered to client,131,28547237.56,2014-03-31
+Low,PO placed with vendor,200,8636104.86,2014-03-31
+Medium,Delivered to client,211,37734640.47,2014-03-31
+Medium,PO placed with vendor,18,427478.55,2014-03-31
+Overdue,Delivered to client,9,3014327.98,2014-03-31
+High,Delivered to client,228,66630496.93,2014-04-30
+Low,Delivered to client,167,40963132.63,2014-04-30
+Low,PO placed with vendor,296,9257496.37,2014-04-30
+Medium,Delivered to client,162,33190620.49,2014-04-30
+Medium,PO placed with vendor,61,6266127.07,2014-04-30
+Overdue,Delivered to client,8,1127805.7,2014-04-30
+High,Delivered to client,177,35826339.21,2014-05-31
+Low,Delivered to client,196,39969457.51,2014-05-31
+Low,PO placed with vendor,283,10940423.86,2014-05-31
+Medium,Delivered to client,266,62537835.94,2014-05-31
+Medium,PO placed with vendor,11,1084141.11,2014-05-31
+Overdue,Delivered to client,19,4805904.99,2014-05-31
+High,Delivered to client,149,39863213.63,2014-06-30
+Low,Delivered to client,216,41704004.87,2014-06-30
+Low,PO placed with vendor,252,3820875.36,2014-06-30
+Medium,Delivered to client,250,53168347.69,2014-06-30
+Medium,PO placed with vendor,2,11100.74,2014-06-30
+Overdue,Delivered to client,3,319083.46,2014-06-30
+High,Delivered to client,149,16481932.8,2014-07-31
+Low,Delivered to client,217,42457371.85,2014-07-31
+Low,PO placed with vendor,246,5028908.48,2014-07-31
+Medium,Delivered to client,217,56446885.78,2014-07-31
+Medium,PO placed with vendor,15,1063330.79,2014-07-31
+Overdue,Delivered to client,7,1096244.46,2014-07-31
+High,Delivered to client,108,32213569.79,2014-08-31
+Low,Delivered to client,251,59043238.67,2014-08-31
+Low,PO placed with vendor,57,761398.08,2014-08-31
+Medium,Delivered to client,227,58832125.79,2014-08-31
+Medium,PO placed with vendor,8,2428158.25,2014-08-31
+Overdue,Delivered to client,47,8325648.93,2014-08-31
+High,Delivered to client,93,30690484.4,2014-09-30
+Low,Delivered to client,233,71914482.31,2014-09-30
+Low,PO placed with vendor,295,8686982.5,2014-09-30
+Medium,Delivered to client,195,58794080.67,2014-09-30
+Overdue,Delivered to client,19,3914775.7,2014-09-30
+High,Delivered to client,121,59144990.230000004,2014-10-31
+Low,Delivered to client,273,67979653.72,2014-10-31
+Low,PO placed with vendor,267,11380827.37,2014-10-31
+Medium,Delivered to client,156,38539060.38,2014-10-31
+Medium,PO placed with vendor,27,2138098.38,2014-10-31
+Overdue,Delivered to client,7,1355446.95,2014-10-31
+High,Delivered to client,129,59419765.15,2014-11-30
+Low,Delivered to client,273,67773740.1,2014-11-30
+Low,PO placed with vendor,208,7958750.31,2014-11-30
+Medium,Delivered to client,162,44922216.51,2014-11-30
+Medium,PO placed with vendor,21,1906781.98,2014-11-30
+Overdue,Delivered to client,7,997564.98,2014-11-30
+High,Delivered to client,129,57782253.82,2014-12-31
+Low,Delivered to client,290,68159240.99,2014-12-31
+Low,PO placed with vendor,204,6237147.71,2014-12-31
+Medium,Delivered to client,184,47743997.61,2014-12-31
+Medium,PO placed with vendor,3,152566.64,2014-12-31
+High,Delivered to client,111,54935302.43,2015-01-31
+Low,Delivered to client,273,59584960.64,2015-01-31
+Low,PO placed with vendor,201,8072391.3,2015-01-31
+Medium,Delivered to client,151,39863637.28,2015-01-31
+Medium,PO placed with vendor,4,62707.25,2015-01-31
+Overdue,Delivered to client,23,2025762.56,2015-01-31
+High,Delivered to client,74,47083939.74,2015-02-28
+Low,Delivered to client,316,56869004.81,2015-02-28
+Low,PO placed with vendor,128,5142074.74,2015-02-28
+Medium,Delivered to client,130,29928115.85,2015-02-28
+Medium,PO placed with vendor,1,440000.0,2015-02-28
+Overdue,Delivered to client,13,2645528.56,2015-02-28
+High,Delivered to client,87,43243963.76,2015-03-31
+Low,Delivered to client,286,44727323.45,2015-03-31
+Low,PO placed with vendor,95,254234.00999999998,2015-03-31
+Medium,Delivered to client,113,16985457.17,2015-03-31
+High,Delivered to client,71,38033090.44,2015-04-30
+Low,Delivered to client,246,28733188.83,2015-04-30
+Low,PO placed with vendor,95,1611017.68,2015-04-30
+Medium,Delivered to client,87,13960570.68,2015-04-30
+Medium,PO placed with vendor,2,61120.0,2015-04-30
+Overdue,Delivered to client,2,126315.35,2015-04-30
+High,Delivered to client,27,14566864.64,2015-05-31
+Low,Delivered to client,230,23304411.05,2015-05-31
+Low,PO placed with vendor,34,158346.4,2015-05-31
+Medium,Delivered to client,90,13768458.36,2015-05-31
+Medium,PO placed with vendor,2,61120.0,2015-05-31
+Overdue,Delivered to client,9,4226094.96,2015-05-31
+High,Delivered to client,21,12282700.9,2015-06-30
+Low,Delivered to client,190,13486217.41,2015-06-30
+Low,PO placed with vendor,23,100989.58,2015-06-30
+Medium,Delivered to client,63,5747076.85,2015-06-30
+Medium,PO placed with vendor,1,183144.0,2015-06-30
+Overdue,Delivered to client,3,1187.7,2015-06-30

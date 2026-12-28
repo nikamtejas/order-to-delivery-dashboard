@@ -1,0 +1,7 @@
+risk_level,orders,late,late_rate,lift,period
+High,1172,354,0.302,1.6726,2011-2013 (rule review)
+Medium,1492,258,0.1729,0.9576,2011-2013 (rule review)
+Low,6401,1025,0.1601,0.8867,2011-2013 (rule review)
+High,833,386,0.4634,2.9949,2014-2015 (hold-out)
+Medium,1571,347,0.2209,1.4276,2014-2015 (hold-out)
+Low,3458,174,0.0503,0.3252,2014-2015 (hold-out)

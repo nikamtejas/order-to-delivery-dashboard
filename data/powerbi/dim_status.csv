@@ -1,0 +1,9 @@
+status,status_sort,status_group,color
+Overdue,1,Open,#C0392B
+Open - due soon,2,Open,#E67E22
+Open - on track,3,Open,#2E86C1
+Not started,4,Open,#95A5A6
+Done late,5,Done,#B7950B
+Done on time,6,Done,#239B56
+Not recorded,7,Done,#BDC3C7
+Not applicable,8,n/a,#D5D8DC

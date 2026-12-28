@@ -1,0 +1,6 @@
+risk_level,risk_sort,color,meaning
+Overdue,1,#C0392B,"Scheduled date passed, not delivered"
+High,2,#E67E22,Both history rules hit
+Medium,3,#F4D03F,One history rule hit
+Low,4,#2E86C1,No rule hit
+Delivered,5,#239B56,Delivered
