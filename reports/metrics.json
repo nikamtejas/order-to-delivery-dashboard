@@ -1,0 +1,172 @@
+{
+  "snapshot_date": "2015-06-30",
+  "orders_in_scope": 10313,
+  "open_orders": 301,
+  "open_by_risk_level": {
+    "Low": 213,
+    "Medium": 64,
+    "High": 21,
+    "Overdue": 3
+  },
+  "open_by_current_step": {
+    "Delivered to client": 277,
+    "PO placed with vendor": 24
+  },
+  "open_value_usd": 31801316.44,
+  "on_time_rate_last_90_days": 0.9443,
+  "backtest": {
+    "rule_review_2011_2013": {
+      "snapshots": 36,
+      "order_snapshots": 9065,
+      "distinct_orders": 3735,
+      "base_late_rate": 0.1806,
+      "by_level": [
+        {
+          "risk_level": "High",
+          "orders": 1172,
+          "late": 354,
+          "late_rate": 0.302,
+          "lift": 1.6726
+        },
+        {
+          "risk_level": "Medium",
+          "orders": 1492,
+          "late": 258,
+          "late_rate": 0.1729,
+          "lift": 0.9576
+        },
+        {
+          "risk_level": "Low",
+          "orders": 6401,
+          "late": 1025,
+          "late_rate": 0.1601,
+          "lift": 0.8867
+        }
+      ],
+      "high_precision": 0.302,
+      "high_recall": 0.2162,
+      "high_or_medium_precision": 0.2297,
+      "high_or_medium_recall": 0.3739,
+      "share_flagged_high_or_medium": 0.2939,
+      "rules": {
+        "lane_history": {
+          "description": "Vendor + shipment mode late in >= 25 % of deliveries (last 12 months)",
+          "counts_to_score": true,
+          "orders_flagged": 1976,
+          "late_rate_when_flagged": 0.2763,
+          "late_rate_when_not_flagged": 0.1539
+        },
+        "country_history": {
+          "description": "Destination late in >= 25 % of deliveries (last 12 months)",
+          "counts_to_score": true,
+          "orders_flagged": 1860,
+          "late_rate_when_flagged": 0.2258,
+          "late_rate_when_not_flagged": 0.1689
+        },
+        "po_late": {
+          "description": "PO not placed by the typical lead time for this shipment mode",
+          "counts_to_score": false,
+          "orders_flagged": 91,
+          "late_rate_when_flagged": 0.0,
+          "late_rate_when_not_flagged": 0.1824
+        }
+      },
+      "late_rate_per_year": [
+        {
+          "year": 2011,
+          "High": 0.312,
+          "Medium": 0.1624,
+          "Low": 0.223,
+          "base_rate": 0.2382
+        },
+        {
+          "year": 2012,
+          "High": 0.2564,
+          "Medium": 0.1268,
+          "Low": 0.0848,
+          "base_rate": 0.1048
+        },
+        {
+          "year": 2013,
+          "High": 0.2222,
+          "Medium": 0.3383,
+          "Low": 0.1885,
+          "base_rate": 0.1972
+        }
+      ]
+    },
+    "holdout_2014_2015": {
+      "snapshots": 18,
+      "order_snapshots": 5862,
+      "distinct_orders": 2326,
+      "base_late_rate": 0.1547,
+      "by_level": [
+        {
+          "risk_level": "High",
+          "orders": 833,
+          "late": 386,
+          "late_rate": 0.4634,
+          "lift": 2.9949
+        },
+        {
+          "risk_level": "Medium",
+          "orders": 1571,
+          "late": 347,
+          "late_rate": 0.2209,
+          "lift": 1.4276
+        },
+        {
+          "risk_level": "Low",
+          "orders": 3458,
+          "late": 174,
+          "late_rate": 0.0503,
+          "lift": 0.3252
+        }
+      ],
+      "high_precision": 0.4634,
+      "high_recall": 0.4256,
+      "high_or_medium_precision": 0.3049,
+      "high_or_medium_recall": 0.8082,
+      "share_flagged_high_or_medium": 0.4101,
+      "rules": {
+        "lane_history": {
+          "description": "Vendor + shipment mode late in >= 25 % of deliveries (last 12 months)",
+          "counts_to_score": true,
+          "orders_flagged": 1672,
+          "late_rate_when_flagged": 0.4258,
+          "late_rate_when_not_flagged": 0.0465
+        },
+        "country_history": {
+          "description": "Destination late in >= 25 % of deliveries (last 12 months)",
+          "counts_to_score": true,
+          "orders_flagged": 1565,
+          "late_rate_when_flagged": 0.2601,
+          "late_rate_when_not_flagged": 0.1164
+        },
+        "po_late": {
+          "description": "PO not placed by the typical lead time for this shipment mode",
+          "counts_to_score": false,
+          "orders_flagged": 85,
+          "late_rate_when_flagged": 0.0235,
+          "late_rate_when_not_flagged": 0.1567
+        }
+      },
+      "late_rate_per_year": [
+        {
+          "year": 2014,
+          "High": 0.4791,
+          "Medium": 0.2559,
+          "Low": 0.055,
+          "base_rate": 0.1774
+        },
+        {
+          "year": 2015,
+          "High": 0.4237,
+          "Medium": 0.1279,
+          "Low": 0.0422,
+          "base_rate": 0.1082
+        }
+      ]
+    }
+  }
+}
